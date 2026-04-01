@@ -1,0 +1,75 @@
+.productDetail{
+    text-align: center;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+h1{
+    text-align: center;
+}
+.cardDiv{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: plum;
+
+}
+.main-card{
+    border: none;
+    background-color: rgb(241, 234, 226);
+    height: 380px;
+    width: 300px;
+    border-radius: 19px;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    margin: 10px 10px 10px 0;
+}
+.imageDiv{
+    height: 150px;
+    width: 100px;
+    margin: 20px auto;
+}
+.imageDiv img{
+    height: 100%;
+    width: 100%;
+}
+.rating{
+    display: flex;
+    gap: 20px;
+}
+.commonCss{
+    margin-bottom: 7px;
+}
+.title{
+    text-align: center;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+.commonCss span{
+    font-weight: bold;
+}
+.btn{
+   height: 30px;
+   width: 80px;
+   margin-top: 14px;
+   margin-left: 25px;
+   background-color: rgb(112, 230, 112);
+   border-radius: 8px;
+   border: none;
+   color: white;
+   cursor: pointer;
+}
+.btn-div{
+    display: flex;
+}
+.remove-btn{
+    background-color: rgb(238, 63, 63);
+    height: 40px;
+   width: 110px;
+    margin-top: 14px;
+   margin-left: 25px;
+    border: none;
+    border-radius: 8px;
+   color: white;
+   cursor: pointer;
+}

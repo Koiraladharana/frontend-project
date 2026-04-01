@@ -1,0 +1,24 @@
+        thead{
+            background-color:#7c3aed;
+            color: white;
+            font-weight: bold;
+        }
+        .t-body{
+            transition: 0.2s;
+            text-align: center;
+         }
+        tbody tr:hover{
+            background-color: #e0e7ff;
+            cursor: pointer;
+         }
+         .tableButton{
+             width: 100px; 
+             height: 50px;
+              border-radius: 8px; 
+              color:white;
+              background-color:rgb(233, 91, 91);
+              transition: 0.3s;
+         }
+         .tableButton:hover{
+             background-color: red;
+         }

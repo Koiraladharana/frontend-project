@@ -1,0 +1,22 @@
+.headerDiv{
+    height: 100px;
+    width: 100%;
+    background-color: antiquewhite;
+    margin: 0;
+}
+.headerDiv ul{
+    display: flex;
+    color: inherit;
+    justify-content: space-between;
+    height: 100%;
+    margin: 0;
+    align-items: center;
+}
+.headerDiv li{
+    list-style: none;
+    font-size: x-large;
+}
+.headerDiv a{
+    text-decoration: none;
+    color: inherit;
+}

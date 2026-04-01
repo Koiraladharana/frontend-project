@@ -1,0 +1,109 @@
+html {
+  margin: 0;
+  padding: 0;
+}
+.main-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  box-sizing: border-box;
+}
+.main-container a{
+  text-decoration: none;
+  color: inherit;
+}
+.full-card {
+  border: 2px solid black;
+  height: 360px;
+  width: 270px;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.full-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(1, 0, 0, 0.2);
+}
+.card-header {
+  background-color: #f15a24;
+  color: white;
+  text-align: center;
+  height: 135px;
+  box-sizing: border-box;
+}
+.card-header h2 {
+  margin: 0;
+  padding: 5px;
+}
+.card-header h5 {
+  margin: 0;
+}
+.image-contaner {
+  margin-top: -45px;
+  height: 95px;
+  width: 105px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.image-contaner img {
+  border: 2px solid black;
+  border-radius: 50%;
+  height: 100%;
+  width: 100%;
+  object-fit: fill;
+}
+.student-info h4 {
+  text-align: center;
+  color: #f15a24;
+  font-weight: bolder;
+  font-size: larger;
+  margin-top: 10px;
+  margin-bottom: 0;
+  text-transform: uppercase;
+}
+.last-card-section {
+  background-color: #f15a24;
+  height: 24px;
+}
+.last-card-section p {
+  margin: 0;
+  padding: 2px;
+  color: white;
+}
+.user-container2 {
+  border: 2px solid black;
+  height: 200px;
+  width: 200px;
+}
+h1 {
+  text-align: center;
+  color: brown;
+}
+.idDiv {
+  display: flex;
+  height: 20px;
+  gap: 52px;
+  margin: 0 10px;
+}
+p {
+  font-weight: bold;
+}
+.emailDiv {
+  display: flex;
+  height: 20px;
+  gap: 28px;
+  margin: 0 10px;
+}
+.phoneDiv {
+  display: flex;
+  height: 20px;
+  gap: 26px;
+  margin: 0 10px;
+}
+.addressDiv {
+  display: flex;
+  height: 55px;
+  gap: 13px;
+  margin: 0 10px;
+}
